@@ -1,9 +1,8 @@
-# toolbox_ml
+# Toolbox
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)]()
 [![Tests](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)]()
 [![pandas](https://img.shields.io/badge/pandas-EDA-150458)]()
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)]()
 
 ## Problema y Solución
 
@@ -16,7 +15,6 @@ Este paquete de Python resuelve ese problema con funciones reutilizables de EDA 
 - Lenguaje: Python 3.10+
 - Datos y estadística: pandas, numpy, scipy
 - Visualización: matplotlib, seaborn
-- Machine Learning: scikit-learn
 - Tests: pytest
 
 ## Instalación
